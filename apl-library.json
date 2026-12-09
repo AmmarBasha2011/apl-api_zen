@@ -1,20 +1,20 @@
 {
-  "name": "api_zen",
-  "package": "api-zen",
-  "version": "1.0.0",
-  "title": "مكتبة api_zen — مكتبة api_zen للغة APL للغة APL",
-  "description": "مكتبة api_zen للغة APL. كلمات عربية للغة APL تلف حزمة api_zen.",
-  "entry": "api_zen_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "api-zen"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "api_zen"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-api_zen"
+ "name": "api_zen",
+ "package": "api-zen",
+ "version": "1.0.0",
+ "title": "مكتبة api_zen للغة APL",
+ "description": "مكتبة api_zen للغة APL. كلمات عربية للغة APL تلف حزمة api_zen.",
+ "entry": "api_zen_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "api-zen"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "api_zen"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-api_zen"
 }
